@@ -2,6 +2,7 @@ import { siteUrl } from '@/lib/site';
 import '@/styles/globals.css';
 import { GoogleAnalytics } from '@next/third-parties/google';
 import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import Script from 'next/script';
@@ -113,6 +114,7 @@ export default function RootLayout({
           <ToastProvider>{children}</ToastProvider>
           <SpeedDialFab />
           <Analytics />
+          <SpeedInsights />
         </ThemeProvider>
       </body>
     </html>
