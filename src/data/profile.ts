@@ -2,7 +2,8 @@ import type { Profile } from '@/types/content';
 
 export const profile: Profile = {
   fullName: 'Nguyen Phu Quy',
-  role: 'Frontend Engineer', // | 'Developer'
+  role: 'Frontend Engineer', // | 'Fullstack Developer'
+  yearsOfExperience: '4+ Years',
   tagline: 'Code today, ship our futures.',
   location: 'Ho Chi Minh City, Vietnam',
   email: 'quynguyen.itengineer@gmail.com',

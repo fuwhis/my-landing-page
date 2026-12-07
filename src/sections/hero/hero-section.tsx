@@ -41,7 +41,10 @@ export function HeroSection() {
               {profile.fullName}
             </h1>
           </div>
-          <TagBadge label={`${profile.role} · 4+ Years`} />
+          <div className="flex flex-wrap items-center gap-2">
+            <TagBadge label={profile.role} color="sky" />
+            <TagBadge label={profile.yearsOfExperience} color="sky-strong" />
+          </div>
           <Typewriter text={profile.heroTypewriterLines} />
 
           <div className="text-muted-foreground flex flex-wrap items-center gap-4 text-sm">

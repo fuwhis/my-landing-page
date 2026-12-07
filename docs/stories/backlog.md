@@ -26,6 +26,7 @@ Populated from brownfield spec intake (`docs/spec-intake/2026-06-08-my-landing-p
 | US-010 | Speed Dial FAB hydration mismatch fix         | tiny   | implemented | `docs/stories/US-010-speed-dial-fab-hydration-mismatch.md` |
 | US-011 | Split fluid blob and bubbles for reuse        | tiny   | implemented | `docs/stories/US-011-fluid-layers-reuse.md`                |
 | US-013 | Contact Close kit fills the form right column | normal | implemented | `docs/stories/US-013-contact-close-kit.md`                 |
+| US-018 | Hero role and years as colored tag badges     | tiny   | implemented | `docs/stories/US-018-hero-tag-badge-colors.md`             |
 
 ## Slicing Rule
 

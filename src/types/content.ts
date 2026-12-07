@@ -91,6 +91,8 @@ export type AboutParagraph = {
 export type Profile = {
   fullName: string;
   role: string;
+  /** Hero pill beside `role`, e.g. "4+ Years". */
+  yearsOfExperience: string;
   tagline: string;
   location: string;
   email: string;

@@ -88,9 +88,14 @@ Overall tone is modern, product-oriented, and recruiter-friendly:
 
 ### Tag Badge (`components/shared/tag-badge.tsx`)
 
-- Pill shape with subtle surface
-- `border-neutral-200 bg-neutral-100`
-- `text-xs font-medium text-neutral-700`
+- Pill shape, `text-xs font-medium`, `rounded-full`
+- `color` stays inside the sky accent system (no second hue):
+  - `neutral` (default): `border-border bg-muted text-surface-foreground`
+  - `sky-soft`: light sky wash
+  - `sky`: mid sky tint
+  - `sky-strong`: filled sky pill
+- Three sky steps so more than two badges can each keep a distinct emphasis
+- Dark mode uses the same steps with `dark:` sky surfaces and text
 
 ### Cards (metrics, projects, timeline, stack groups)
 
