@@ -30,8 +30,8 @@ export function HeroSection() {
       <div className="grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
         <div className="space-y-6">
           <PageMascot
-            directions="/mascots/otter-directions.webp"
-            reactions="/mascots/otter-reactions.webp"
+            directions="/mascots/orca/orca-directions.webp"
+            reactions="/mascots/orca/orca-reactions.webp"
             size={150}
             label={`${profile.fullName} mascot`}
             className="shrink-0"

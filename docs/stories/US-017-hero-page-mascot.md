@@ -12,7 +12,7 @@ normal
 
 Hero places an interactive `page-mascot` character beside the visible `h1`
 (`profile.fullName`). Uses the packaged dependency `page-mascot` and existing
-otter sprite sheets served from `public/mascots/`.
+orca sprite sheets served from `public/mascots/`.
 
 Cursor tracking and click reactions come from the library. Tracking is off
 without a fine pointer; click squash honours `prefers-reduced-motion`.
@@ -25,7 +25,7 @@ without a fine pointer; click squash honours `prefers-reduced-motion`.
 ## Acceptance Criteria
 
 - [ ] `page-mascot` is a project dependency in `package.json` (no global skill install required for this story).
-- [ ] Otter `directions` + `reactions` sheets live under `public/mascots/`.
+- [ ] orca `directions` + `reactions` sheets live under `public/mascots/<mascots_name>`.
 - [ ] Client wrapper `src/components/motion/page-mascot.tsx` renders `Mascot` for App Router.
 - [ ] Hero shows mascot beside `profile.fullName`; `h1` copy unchanged.
 - [ ] No horizontal overflow on mobile.
@@ -56,5 +56,5 @@ Story matrix row US-017.
 
 - `npm run lint:check && npm run prettier:check && npm run build` — pass
 - Dependency: `page-mascot@0.1.0` in `package.json`
-- Assets: `public/mascots/otter-directions.webp`, `public/mascots/otter-reactions.webp`
+- Assets: `public/mascots/orca-directions.webp`, `public/mascots/orca-reactions.webp`
 - Hero brand row: `PageMascot` beside `h1` (`profile.fullName`)

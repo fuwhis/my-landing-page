@@ -52,7 +52,7 @@ Living product contract for visual and interaction rules. As-built detail lives 
   cycling `profile.heroTypewriterLines` (React timers + CSS caret; no Motion).
   Document `h1` stays `profile.fullName`.
 - Hero brand row uses `PageMascot` (`src/components/motion/page-mascot.tsx`) from
-  the `page-mascot` dependency with otter sheets in `public/mascots/`. Library
+  the `page-mascot` dependency with orca sheets in `public/mascots/`. Library
   disables cursor tracking without a fine pointer and honours reduced-motion on
   click squash.
 - V.A.S.T decorative letters use `Letter3DSwap`
